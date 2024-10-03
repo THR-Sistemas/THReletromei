@@ -1,0 +1,100 @@
+object dmTelaGeralModalIntegracao: TdmTelaGeralModalIntegracao
+  OldCreateOrder = False
+  OnCreate = DataModuleCreate
+  Height = 105
+  Width = 348
+  object sqlCliente: TSQLDataSet
+    SchemaName = 'dbo'
+    CommandText = 
+      'SELECT DISTINCT FCFO.CODCOLIGADA, FCFO.CODCFO, FCFO.NOME, FCFO.N' +
+      'OMEFANTASIA, FCFO.CIDADE, FCFO.CGCCFO, FCFO.TELEFONE, FCFO.PESSO' +
+      'AFISOUJUR, FCFO.CODETD,ATIVO,'#13#10'TRPR.CODRPR,TRPR.NOME NOMEREPRESE' +
+      'NTANTE'#13#10'FROM FCFO'#13#10'LEFT OUTER JOIN FCFODEF ON (FCFO.CODCOLIGADA ' +
+      '= FCFODEF.CODCOLCFO AND FCFO.CODCFO = FCFODEF.CODCFO)'#13#10'LEFT OUTE' +
+      'R JOIN TRPR ON (TRPR.CODCOLIGADA = FCFODEF.CODCOLIGADA AND TRPR.' +
+      'CODRPR = FCFODEF.CODRPR AND TRPR.INATIVO = 0)'#13#10'WHERE (FCFO.CODCO' +
+      'LIGADA = 0 OR FCFO.CODCOLIGADA =:P_CODCOLIGADA)'#13#10'      AND FCFO.' +
+      'PAGREC IN (1,3)'
+    MaxBlobSize = 1
+    Params = <
+      item
+        DataType = ftSmallint
+        Name = 'P_CODCOLIGADA'
+        ParamType = ptInput
+      end>
+    SQLConnection = dmPrincipal.Conn
+    Left = 43
+    Top = 30
+  end
+  object dspCliente: TDataSetProvider
+    DataSet = sqlCliente
+    Left = 110
+    Top = 30
+  end
+  object cdsCliente: TClientDataSet
+    Aggregates = <>
+    Params = <
+      item
+        DataType = ftSmallint
+        Name = 'P_CODCOLIGADA'
+        ParamType = ptInput
+      end>
+    ProviderName = 'dspCliente'
+    Left = 187
+    Top = 30
+    object cdsClienteCODCOLIGADA: TSmallintField
+      FieldName = 'CODCOLIGADA'
+      Required = True
+    end
+    object cdsClienteCODCFO: TStringField
+      FieldName = 'CODCFO'
+      Required = True
+      Size = 25
+    end
+    object cdsClienteNOME: TStringField
+      FieldName = 'NOME'
+      Size = 60
+    end
+    object cdsClienteNOMEFANTASIA: TStringField
+      FieldName = 'NOMEFANTASIA'
+      Size = 60
+    end
+    object cdsClienteCIDADE: TStringField
+      FieldName = 'CIDADE'
+      Size = 32
+    end
+    object cdsClienteCGCCFO: TStringField
+      FieldName = 'CGCCFO'
+    end
+    object cdsClienteTELEFONE: TStringField
+      FieldName = 'TELEFONE'
+      Size = 15
+    end
+    object cdsClientePESSOAFISOUJUR: TStringField
+      FieldName = 'PESSOAFISOUJUR'
+      Required = True
+      Size = 1
+    end
+    object cdsClienteCODETD: TStringField
+      FieldName = 'CODETD'
+      Size = 2
+    end
+    object cdsClienteATIVO: TSmallintField
+      FieldName = 'ATIVO'
+      Required = True
+    end
+    object cdsClienteCODRPR: TStringField
+      FieldName = 'CODRPR'
+      Size = 15
+    end
+    object cdsClienteNOMEREPRESENTANTE: TStringField
+      FieldName = 'NOMEREPRESENTANTE'
+      Size = 40
+    end
+  end
+  object dtsCliente: TDataSource
+    DataSet = cdsCliente
+    Left = 268
+    Top = 30
+  end
+end
