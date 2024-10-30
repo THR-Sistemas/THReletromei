@@ -661,9 +661,10 @@ begin
     else
       Exit;
 
-  if SQLExecuteRetornoNumerico(' SELECT COUNT(A.NSEQITEM) ITENS FROM CRMITEMMOVIMENTO A (NOLOCK) ' +
-                               ' WHERE A.IDMOV = '+ dmPedido.cdsPedidoIDMOV.AsString+
-                               ' AND A.CODCOLIGADA = '+dmPedido.cdsPedidoCODCOLIGADA.AsString,'ITENS') >= 25 then
+//  if SQLExecuteRetornoNumerico(' SELECT COUNT(A.NSEQITEM) ITENS FROM CRMITEMMOVIMENTO A (NOLOCK) ' +
+//                               ' WHERE A.IDMOV = '+ dmPedido.cdsPedidoIDMOV.AsString+
+//                               ' AND A.CODCOLIGADA = '+dmPedido.cdsPedidoCODCOLIGADA.AsString,'ITENS') >= 25 then
+  if (dmPedido.cdsItemPedido.recordCount >= 25) then
   begin
     Application.MessageBox('Não é permitido adicionar mais de 25 itens!', 'CRMi', MB_ICONWARNING);
     Exit;
@@ -2821,9 +2822,10 @@ begin
   end;
 
 
-  if SQLExecuteRetornoNumerico(' SELECT COUNT(A.NSEQITEM) ITENS FROM CRMITEMMOVIMENTO A (NOLOCK) ' +
-                               ' WHERE A.IDMOV = '+ dmPedido.cdsPedidoIDMOV.AsString+
-                               ' AND A.CODCOLIGADA = '+dmPedido.cdsPedidoCODCOLIGADA.AsString,'ITENS') >= 25 then
+//  if SQLExecuteRetornoNumerico(' SELECT COUNT(A.NSEQITEM) ITENS FROM CRMITEMMOVIMENTO A (NOLOCK) ' +
+//                               ' WHERE A.IDMOV = '+ dmPedido.cdsPedidoIDMOV.AsString+
+//                               ' AND A.CODCOLIGADA = '+dmPedido.cdsPedidoCODCOLIGADA.AsString,'ITENS') >= 25 then
+  if (dmPedido.cdsItemPedido.recordCount >= 25) then
   begin
     Application.MessageBox('Não é permitido adicionar mais de 25 itens!', 'CRMi', MB_ICONWARNING);
     Exit;

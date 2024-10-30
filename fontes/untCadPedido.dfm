@@ -1588,10 +1588,6 @@ inherited frmCadPedido: TfrmCadPedido
       object tsFrete: TTabSheet
         Caption = 'Frete'
         ImageIndex = 1
-        ExplicitLeft = 0
-        ExplicitTop = 0
-        ExplicitWidth = 0
-        ExplicitHeight = 368
         object Label31: TLabel
           Left = 583
           Top = 208
@@ -1760,10 +1756,6 @@ inherited frmCadPedido: TfrmCadPedido
       object tsObs: TTabSheet
         Caption = 'Desmembramento'
         ImageIndex = 2
-        ExplicitLeft = 0
-        ExplicitTop = 0
-        ExplicitWidth = 0
-        ExplicitHeight = 368
         object pObs: TPanel
           Left = 0
           Top = 0
@@ -1771,7 +1763,6 @@ inherited frmCadPedido: TfrmCadPedido
           Height = 371
           Align = alClient
           TabOrder = 0
-          ExplicitHeight = 368
           object Panel3: TPanel
             Left = 1
             Top = 1
@@ -1866,7 +1857,6 @@ inherited frmCadPedido: TfrmCadPedido
             BevelInner = bvLowered
             Color = clWhite
             TabOrder = 1
-            ExplicitHeight = 321
             object dbOBS: TDBMemo
               Left = 2
               Top = 2
@@ -1891,7 +1881,6 @@ inherited frmCadPedido: TfrmCadPedido
               DataSource = dmPedido.dtsPedido
               MaxLength = 60
               TabOrder = 1
-              ExplicitHeight = 153
             end
             object Panel7: TPanel
               Left = 2
@@ -2290,7 +2279,6 @@ inherited frmCadPedido: TfrmCadPedido
               Height = 286
               Align = alClient
               TabOrder = 2
-              ExplicitHeight = 283
               object cxGrid7DBTableView1: TcxGridDBTableView
                 Navigator.Buttons.CustomButtons = <>
                 DataController.DataSource = dmPedido.dsMaquinas
@@ -2325,10 +2313,6 @@ inherited frmCadPedido: TfrmCadPedido
           object TabSheet3: TTabSheet
             Caption = 'Chapas'
             ImageIndex = 1
-            ExplicitLeft = 0
-            ExplicitTop = 0
-            ExplicitWidth = 0
-            ExplicitHeight = 342
             object pnlEditaChapa: TPanel
               Left = 0
               Top = 27
@@ -2653,7 +2637,6 @@ inherited frmCadPedido: TfrmCadPedido
               Height = 261
               Align = alClient
               TabOrder = 2
-              ExplicitHeight = 258
               object cxGrid6DBTableView1: TcxGridDBTableView
                 Navigator.Buttons.CustomButtons = <>
                 DataController.DataSource = dmPedido.dsChapas
@@ -2721,7 +2704,7 @@ inherited frmCadPedido: TfrmCadPedido
           object lblpretoral: TLabel
             Left = 394
             Top = 28
-            Width = 82
+            Width = 79
             Height = 13
             Caption = 'PRETO W 70730'
           end
@@ -5267,7 +5250,7 @@ inherited frmCadPedido: TfrmCadPedido
     Left = 48
     Top = 305
     Bitmap = {
-      494C010109000E005C0510001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
+      494C010109000E00600510001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
       0000000000003600000028000000400000003000000001002000000000000030
       0000000000000000000000000000000000000000000000000000000000000000
       0000000000000000000000000000000000000000000000000000000000000000
