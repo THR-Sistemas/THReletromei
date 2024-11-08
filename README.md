@@ -25,6 +25,7 @@ O projeto CRM Eletromei é compatível com Delphi® 10.1 Berlin Version 24.0.228
    * JCL
    * JVCL
    * MadCollection
+     
 Esta configuração está em uma máquina virtual Windows 8.1 (32 bits)
 
 ## Recursos do CRM Eletromei 
