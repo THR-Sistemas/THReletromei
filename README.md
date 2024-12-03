@@ -47,7 +47,7 @@ Esta configuração está em uma máquina virtual Windows 8.1 (32 bits)
    * Motivo
    * Representante
    * Origem Contato
-   * Scritp Telemarketing     
+   * Scritp Telemarketing 
  * Relatórios
    * Gerador
  * Opções
