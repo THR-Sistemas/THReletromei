@@ -30,7 +30,7 @@ uses
   dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue, dxSkinVisualStudio2013Dark,
   dxSkinVisualStudio2013Light, System.ImageList, Vcl.Menus, cxGroupBox,
   cxRadioGroup, Data.FMTBcd, Datasnap.DBClient, Datasnap.Provider, Data.SqlExpr,
-  cxMemo;
+  cxMemo, JvExtComponent, JvPanel, cxLabel;
 
 type
   TfrmCadPedido2 = class(TfrmCadPedido)

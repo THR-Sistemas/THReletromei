@@ -1,6 +1,7 @@
 inherited frmCadPedido2: TfrmCadPedido2
   ClientHeight = 715
   ClientWidth = 1361
+  ExplicitLeft = -149
   ExplicitWidth = 1367
   ExplicitHeight = 744
   PixelsPerInch = 96
@@ -65,6 +66,8 @@ inherited frmCadPedido2: TfrmCadPedido2
       ExplicitWidth = 1245
       ExplicitHeight = 396
       inherited tsIdentificacao: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited pMovimento: TPanel
@@ -148,11 +151,11 @@ inherited frmCadPedido2: TfrmCadPedido2
             ExplicitTop = 245
           end
           inherited Label20: TLabel
-            Left = 469
-            Top = 147
+            Left = 724
+            Top = 151
             Visible = False
-            ExplicitLeft = 469
-            ExplicitTop = 147
+            ExplicitLeft = 724
+            ExplicitTop = 151
           end
           object lblNumMov: TLabel [23]
             Left = 607
@@ -334,12 +337,12 @@ inherited frmCadPedido2: TfrmCadPedido2
             TabOrder = 26
           end
           inherited GroupBox1: TGroupBox
-            Left = 927
+            Left = 971
             Top = 7
             Width = 229
             Height = 197
             TabOrder = 35
-            ExplicitLeft = 927
+            ExplicitLeft = 971
             ExplicitTop = 7
             ExplicitWidth = 229
             ExplicitHeight = 197
@@ -432,11 +435,11 @@ inherited frmCadPedido2: TfrmCadPedido2
             end
           end
           inherited GroupBox2: TGroupBox
-            Left = 927
+            Left = 971
             Top = 210
             TabOrder = 55
             Visible = False
-            ExplicitLeft = 927
+            ExplicitLeft = 971
             ExplicitTop = 210
             inherited DBText6: TDBText
               Left = 16
@@ -583,12 +586,12 @@ inherited frmCadPedido2: TfrmCadPedido2
             TabOrder = 32
           end
           inherited DBEdit1: TDBEdit
-            Left = 469
-            Top = 163
+            Left = 724
+            Top = 167
             TabOrder = 48
             Visible = False
-            ExplicitLeft = 469
-            ExplicitTop = 163
+            ExplicitLeft = 724
+            ExplicitTop = 167
           end
           inherited DBEdit2: TDBEdit
             TabOrder = 54
@@ -632,11 +635,13 @@ inherited frmCadPedido2: TfrmCadPedido2
             ExplicitWidth = 62
           end
           inherited gbValidador: TGroupBox
-            Left = 927
+            Left = 971
             Top = 291
+            Width = 266
             TabOrder = 52
-            ExplicitLeft = 927
+            ExplicitLeft = 971
             ExplicitTop = 291
+            ExplicitWidth = 266
             inherited dbtUsuarioValidador: TDBText
               Font.Style = []
             end
@@ -667,9 +672,11 @@ inherited frmCadPedido2: TfrmCadPedido2
             ExplicitTop = 24
           end
           inherited dbrFinalidade: TDBRadioGroup
+            Width = 703
             Visible = False
+            ExplicitWidth = 703
           end
-          object dbedtnummov: TDBEdit
+          object dbedtnummov: TDBEdit [81]
             Left = 607
             Top = 67
             Width = 121
@@ -680,7 +687,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             ReadOnly = True
             TabOrder = 36
           end
-          object dbstatuseng: TDBEdit
+          object dbstatuseng: TDBEdit [82]
             Left = 734
             Top = 67
             Width = 187
@@ -691,7 +698,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             ReadOnly = True
             TabOrder = 37
           end
-          object cbstatuseng: TJvDBComboBox
+          object cbstatuseng: TJvDBComboBox [83]
             Left = 734
             Top = 67
             Width = 187
@@ -716,7 +723,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             ListSettings.OutfilteredValueFont.Style = []
             OnEnter = cbstatusengEnter
           end
-          object dbPrevLiberacao: TJvDBDateEdit
+          object dbPrevLiberacao: TJvDBDateEdit [84]
             Left = 16
             Top = 193
             Width = 121
@@ -731,7 +738,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             OnExit = dbDataEntregaExit
             DisabledColor = clInfoBk
           end
-          object dbProjetista: TcxDBLookupComboBox
+          object dbProjetista: TcxDBLookupComboBox [85]
             Left = 156
             Top = 193
             DataBinding.DataField = 'CODUSUPROJETISTA'
@@ -748,7 +755,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             TabOrder = 41
             Width = 167
           end
-          object dbtempoprojeto: TcxDBTimeEdit
+          object dbtempoprojeto: TcxDBTimeEdit [86]
             Left = 339
             Top = 193
             DataBinding.DataField = 'TEMPOPROJETO'
@@ -759,7 +766,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             Visible = False
             Width = 89
           end
-          object dbeditstatus: TDBEdit
+          object dbeditstatus: TDBEdit [87]
             Left = 120
             Top = 24
             Width = 188
@@ -772,7 +779,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             ReadOnly = True
             TabOrder = 43
           end
-          object dtMetaFinalizacao: TJvDBDateEdit
+          object dtMetaFinalizacao: TJvDBDateEdit [88]
             Left = 443
             Top = 193
             Width = 121
@@ -783,7 +790,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             ShowNullDate = False
             TabOrder = 50
           end
-          object dbHorasProjeto: TDBEdit
+          object dbHorasProjeto: TDBEdit [89]
             Left = 339
             Top = 193
             Width = 89
@@ -795,12 +802,17 @@ inherited frmCadPedido2: TfrmCadPedido2
             TabOrder = 51
             Visible = False
           end
+          inherited pNatureza: TJvPanel
+            TabOrder = 56
+            Visible = False
+          end
         end
       end
       inherited tsFrete: TTabSheet
         ExplicitLeft = 4
         ExplicitTop = 24
         ExplicitWidth = 1237
+        ExplicitHeight = 368
         inherited rgFrete: TDBRadioGroup
           ReadOnly = True
         end
@@ -837,10 +849,12 @@ inherited frmCadPedido2: TfrmCadPedido2
         ExplicitLeft = 4
         ExplicitTop = 24
         ExplicitWidth = 1237
+        ExplicitHeight = 368
         inherited pObs: TPanel
           Width = 1237
           Height = 368
           ExplicitWidth = 1237
+          ExplicitHeight = 368
           inherited Panel3: TPanel
             Width = 1235
             ExplicitWidth = 1235
@@ -849,6 +863,7 @@ inherited frmCadPedido2: TfrmCadPedido2
             Width = 1235
             Height = 321
             ExplicitWidth = 1235
+            ExplicitHeight = 321
             inherited dbOBS: TDBMemo
               Width = 1231
               Height = 63
@@ -1808,6 +1823,8 @@ inherited frmCadPedido2: TfrmCadPedido2
         end
       end
       inherited TabMaquinas: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited PageControl3: TPageControl
@@ -1817,6 +1834,8 @@ inherited frmCadPedido2: TfrmCadPedido2
           ExplicitHeight = 368
           inherited TabHoraMaquinas: TTabSheet
             OnShow = TabHoraMaquinasShow
+            ExplicitLeft = 4
+            ExplicitTop = 4
             ExplicitWidth = 1229
             ExplicitHeight = 342
             inherited pnlEditaMaquina: TPanel
@@ -1843,12 +1862,14 @@ inherited frmCadPedido2: TfrmCadPedido2
               Width = 1229
               Height = 283
               ExplicitWidth = 1229
+              ExplicitHeight = 283
             end
           end
           inherited TabSheet3: TTabSheet
             ExplicitLeft = 4
             ExplicitTop = 4
             ExplicitWidth = 1229
+            ExplicitHeight = 342
             inherited pnlEditaChapa: TPanel
               Width = 1229
               ExplicitWidth = 1229
@@ -1867,6 +1888,7 @@ inherited frmCadPedido2: TfrmCadPedido2
               Width = 1229
               Height = 258
               ExplicitWidth = 1229
+              ExplicitHeight = 258
             end
           end
         end
@@ -1974,6 +1996,8 @@ inherited frmCadPedido2: TfrmCadPedido2
         end
       end
       inherited TabSheet2: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited cxGrid555: TcxGrid
@@ -1988,6 +2012,8 @@ inherited frmCadPedido2: TfrmCadPedido2
         end
       end
       inherited TabSheetDesvio: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited cxGridDesvio: TcxGrid
@@ -2002,6 +2028,8 @@ inherited frmCadPedido2: TfrmCadPedido2
         end
       end
       inherited TabSheetInfoTecnica: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited cxGridInfo: TcxGrid
@@ -2067,6 +2095,8 @@ inherited frmCadPedido2: TfrmCadPedido2
         end
       end
       inherited TabSheet1: TTabSheet
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 368
         inherited cxDBMemo2: TcxDBMemo
@@ -2091,6 +2121,8 @@ inherited frmCadPedido2: TfrmCadPedido2
       ExplicitHeight = 290
       inherited tsProdutos: TTabSheet
         TabVisible = False
+        ExplicitLeft = 4
+        ExplicitTop = 24
         ExplicitWidth = 1237
         ExplicitHeight = 262
         inherited JvNetscapeSplitter2: TJvNetscapeSplitter
@@ -2136,6 +2168,9 @@ inherited frmCadPedido2: TfrmCadPedido2
             Visible = False
             ExplicitLeft = 217
             ExplicitTop = -5
+            inherited JvLabel1: TJvLabel
+              Height = 26
+            end
           end
           inherited btnConsProd: TJvXPButton
             Left = 301
@@ -2714,7 +2749,7 @@ inherited frmCadPedido2: TfrmCadPedido2
   end
   inherited ImageList1: TImageList
     Bitmap = {
-      494C010109000E00B00410001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
+      494C010109000E00C40410001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
       0000000000003600000028000000400000003000000001002000000000000030
       0000000000000000000000000000000000000000000000000000000000000000
       0000000000000000000000000000000000000000000000000000000000000000

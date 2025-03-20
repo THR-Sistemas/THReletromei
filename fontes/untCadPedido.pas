@@ -30,7 +30,8 @@ uses
   dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, System.ImageList,
   Vcl.Menus,SQLExpr, cxDropDownEdit, cxContainer, cxTextEdit, cxMaskEdit,
   cxSpinEdit, cxTimeEdit, cxDBEdit, cxGroupBox, cxRadioGroup, JvDBCheckBox,
-  Datasnap.DBClient, cxMemo, Data.FMTBcd, Datasnap.Provider;
+  Datasnap.DBClient, cxMemo, Data.FMTBcd, Datasnap.Provider,
+  JvExtComponent, JvPanel, cxLabel;
 
 type
   TfrmCadPedido = class(TfrmBaseCad)
@@ -470,6 +471,10 @@ type
     dbDateReprogramacao: TJvDBDateEdit;
     lbReprogramacao: TLabel;
     dbrFinalidade: TDBRadioGroup;
+    pNatureza: TJvPanel;
+    dbeNatureza2_NOME: TDBEdit;
+    dbe2_CODNAT: TDBEdit;
+    cxLabel1: TcxLabel;
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormCreate(Sender: TObject);
     procedure FormShow(Sender: TObject);
@@ -522,6 +527,8 @@ type
     procedure VerificaOrcamentoRestrito;
     procedure dbeTri_CODCFOExit(Sender: TObject);
     procedure cxDBCOperacaoTriangularClick(Sender: TObject);
+    procedure dbrFinalidadeChange(Sender: TObject);
+    procedure dbe2_CODNATExit(Sender: TObject);
   private
     { Private declarations }
     Natureza: String;
@@ -1025,6 +1032,16 @@ begin
     sqlInfoTecnica.Params.ParamByName('CODCOLIGADA').AsInteger := dmPedido.cdsPedidoCODCOLIGADA.AsInteger;
     sqlInfoTecnica.Params.ParamByName('IDMOVPEDIDO').AsInteger := dmPedido.cdsPedidoIDMOV.AsInteger;
     cdsInfoTecnica.Open;
+
+  if PageControl2.ActivePage = tsIdentificacao then
+  begin
+    try
+      pNatureza.BringToFront;
+      dbe2_CODNAT.BringToFront;
+    except on E: Exception do
+    end;
+  end;
+
 end;
 
 procedure TfrmCadPedido.cxDBCOperacaoTriangularClick(Sender: TObject);
@@ -1075,6 +1092,69 @@ begin
     end;
     if dbPedidoCliente.CanFocus then dbPedidoCliente.SetFocus;
   end;     }
+end;
+
+procedure TfrmCadPedido.dbe2_CODNATExit(Sender: TObject);
+var cID : String;
+    i: Integer;
+begin
+  if dmPedido.BloqueioEdicao then
+  begin
+    Application.MessageBox('Movimento em edição por outro usuário!', 'CRMi', MB_ICONWARNING);
+    Exit;
+  end;
+
+  inherited;
+  if TDBEdit(Sender).Modified then
+    with dmPedido,dmPrincipal do
+    begin
+(*
+        sqlAux3.Close;
+        sqlAux3.CommandText := ' SELECT IDNAT FROM DNATUREZA ' +
+                               ' WHERE CODCOLIGADA = ' + IntToStr( fGetColigada ) +
+                               '   AND CODNAT = ' + QuotedStr( Natureza );
+        sqlAux3.Open;
+        sqlAux3.First;
+
+        CID := '';
+        while not sqlAux3.Eof do
+        begin
+          if cID <> '' then cID := cID + ' , ';
+          cId := cId + sqlAux3.FieldByName('IDNAT').AsString;
+
+          sqlAux3.Next;
+        end;
+*)
+
+      Pesquisa(cdsPedido, 'DNATUREZA', 'IDNAT',
+               ['CODNATUREZA','NOMENATUREZA','IDNAT'],['CODNAT','NOME','IDNAT'],
+               ['Código','Nome','Id'],' AND ATIVO = 1 AND LEN(CODNAT) > 5 AND ( CODNAT like ''5.1%'' OR CODNAT like ''6.1%'' )',Sender, false, true);
+
+      if cdsItemPedido.Active then
+      begin
+        try
+          cdsItemPedido.Tag := 1;
+
+          cdsItemPedido.First;
+          while not cdsItemPedido.Eof do
+          begin
+            CalculaImpostos;
+           // CalculaDescontos;
+            if cdsItemPedido.State = dsBrowse then
+              cdsItemPedido.Edit;
+            CalculaTotalItem;
+            cdsItemPedido.Next;
+          end;
+        finally
+          cdsItemPedido.Tag := 0;
+        end;
+
+        CalculaTotalGeral;
+      end;
+    end;
+
+  dbe_CODNAT.Modified := false;
+  dbeNatureza_NOME.Modified := false;
 end;
 
 procedure TfrmCadPedido.dbeTri_CODCFOExit(Sender: TObject);
@@ -1322,6 +1402,27 @@ begin
     dmPedido.cdsPedidoDATAENTREGA.AsDateTime := Datafinal(dmPedido.cdsPedidoDATAEMISSAO.AsDateTime,dmPedido.cdsPedidoPRAZOENTREGA.AsInteger);
     dbDataEntregaExit(sender);
   end;
+end;
+
+procedure TfrmCadPedido.dbrFinalidadeChange(Sender: TObject);
+begin
+  inherited;
+
+  if PageControl2.ActivePage = tsIdentificacao then
+  begin
+    try
+      dbe2_CODNAT.Enabled := dbrFinalidade.ItemIndex = 4;
+      dbeNatureza2_NOME.Enabled := dbrFinalidade.ItemIndex = 4;
+      pNatureza.BringToFront;
+      dbe2_CODNAT.BringToFront;
+
+      if dbrFinalidade.ItemIndex = 4 then
+        dbe2_CODNAT.setfocus;
+    except on E: Exception do
+    end;
+  end;
+
+
 end;
 
 procedure TfrmCadPedido.Editar1Click(Sender: TObject);
@@ -2449,6 +2550,8 @@ begin
       dbe_CODCFO.Enabled := False;
       dbeCliente_NOME.Enabled := False;
       dbrFinalidade.Enabled := False;
+      dbe2_CODNAT.Enabled := False;
+      dbeNatureza2_NOME.Enabled := False;
       dbe_CGCCFO.Enabled := False;
       btnIntegracao.Enabled := False;
       dbe_CODNAT.Enabled := False;
@@ -2560,6 +2663,8 @@ begin
       dbe_CODCFO.Enabled := False;
       dbeCliente_NOME.Enabled := False;
       dbrFinalidade.Enabled := False;
+      dbe2_CODNAT.Enabled := False;
+      dbeNatureza2_NOME.Enabled := False;
       dbe_CGCCFO.Enabled := False;
       btnIntegracao.Enabled := False;
       dbe_CODNAT.Enabled := False;

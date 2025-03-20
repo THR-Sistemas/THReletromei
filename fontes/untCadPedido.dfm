@@ -2,16 +2,16 @@ inherited frmCadPedido: TfrmCadPedido
   ActiveControl = PageControl1
   Caption = 'Cadastro de Pedido'
   ClientHeight = 744
-  ClientWidth = 1223
-  ExplicitWidth = 1229
+  ClientWidth = 1267
+  ExplicitWidth = 1273
   ExplicitHeight = 773
   PixelsPerInch = 96
   TextHeight = 13
   inherited StatusBar1: TStatusBar
     Top = 725
-    Width = 1223
+    Width = 1267
     ExplicitTop = 725
-    ExplicitWidth = 1223
+    ExplicitWidth = 1267
   end
   inherited pnlBotoes: TPanel
     Height = 725
@@ -56,14 +56,14 @@ inherited frmCadPedido: TfrmCadPedido
     end
   end
   inherited pnlTrabalho: TPanel
-    Width = 1107
+    Width = 1151
     Height = 725
-    ExplicitWidth = 1107
+    ExplicitWidth = 1151
     ExplicitHeight = 725
     object JvNetscapeSplitter1: TJvNetscapeSplitter
       Left = 0
       Top = 399
-      Width = 1107
+      Width = 1151
       Height = 10
       Cursor = crVSplit
       Align = alBottom
@@ -71,11 +71,12 @@ inherited frmCadPedido: TfrmCadPedido
       Minimized = False
       ButtonCursor = crDefault
       ExplicitTop = 391
+      ExplicitWidth = 1107
     end
     object PageControl2: TPageControl
       Left = 0
       Top = 0
-      Width = 1107
+      Width = 1151
       Height = 399
       ActivePage = tsIdentificacao
       Align = alClient
@@ -86,14 +87,14 @@ inherited frmCadPedido: TfrmCadPedido
         object pMovimento: TPanel
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 371
           Align = alClient
           BevelInner = bvLowered
           TabOrder = 0
           object Label24: TLabel
-            Left = 307
-            Top = 181
+            Left = 536
+            Top = 180
             Width = 81
             Height = 13
             Caption = '&15. Desconto (%)'
@@ -271,8 +272,8 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object Label13: TLabel
-            Left = 448
-            Top = 134
+            Left = 15
+            Top = 180
             Width = 135
             Height = 13
             Caption = '&12. Condi'#231#227'o de Pagamento'
@@ -320,8 +321,8 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object Label16: TLabel
-            Left = 16
-            Top = 181
+            Left = 245
+            Top = 180
             Width = 57
             Height = 13
             Caption = '&13. Revis'#227'o'
@@ -336,7 +337,7 @@ inherited frmCadPedido: TfrmCadPedido
             Transparent = True
           end
           object Label17: TLabel
-            Left = 92
+            Left = 321
             Top = 180
             Width = 125
             Height = 13
@@ -369,7 +370,7 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object Label19: TLabel
-            Left = 607
+            Left = 647
             Top = 94
             Width = 52
             Height = 13
@@ -436,7 +437,7 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object Label25: TLabel
-            Left = 629
+            Left = 858
             Top = 180
             Width = 91
             Height = 13
@@ -452,7 +453,7 @@ inherited frmCadPedido: TfrmCadPedido
             Transparent = True
           end
           object Label20: TLabel
-            Left = 607
+            Left = 647
             Top = 51
             Width = 85
             Height = 13
@@ -468,7 +469,7 @@ inherited frmCadPedido: TfrmCadPedido
             Transparent = True
           end
           object Label45: TLabel
-            Left = 495
+            Left = 724
             Top = 180
             Width = 103
             Height = 13
@@ -484,8 +485,8 @@ inherited frmCadPedido: TfrmCadPedido
             Transparent = True
           end
           object Label_46: TLabel
-            Left = 399
-            Top = 181
+            Left = 628
+            Top = 180
             Width = 55
             Height = 13
             Caption = '&16. Pipeline'
@@ -635,8 +636,8 @@ inherited frmCadPedido: TfrmCadPedido
             TabOrder = 7
           end
           object dbContato: TDBEdit
-            Left = 92
-            Top = 196
+            Left = 321
+            Top = 197
             Width = 209
             Height = 21
             CharCase = ecUpperCase
@@ -657,7 +658,7 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object GroupBox1: TGroupBox
-            Left = 871
+            Left = 911
             Top = 8
             Width = 218
             Height = 80
@@ -804,7 +805,7 @@ inherited frmCadPedido: TfrmCadPedido
             end
           end
           object GroupBox2: TGroupBox
-            Left = 871
+            Left = 911
             Top = 94
             Width = 218
             Height = 75
@@ -869,7 +870,7 @@ inherited frmCadPedido: TfrmCadPedido
             end
           end
           object dbDesconto: TDBEdit
-            Left = 307
+            Left = 536
             Top = 197
             Width = 86
             Height = 21
@@ -879,8 +880,8 @@ inherited frmCadPedido: TfrmCadPedido
             TabOrder = 34
           end
           object dtFollwup: TJvDBDateEdit
-            Left = 629
-            Top = 196
+            Left = 858
+            Top = 197
             Width = 121
             Height = 21
             DataField = 'DATAFOLLOWUP'
@@ -995,7 +996,7 @@ inherited frmCadPedido: TfrmCadPedido
           end
           object dbe_CODCFO: TDBEdit
             Left = 16
-            Top = 107
+            Top = 109
             Width = 114
             Height = 21
             CharCase = ecUpperCase
@@ -1007,7 +1008,7 @@ inherited frmCadPedido: TfrmCadPedido
           end
           object dbeCliente_NOME: TDBEdit
             Left = 136
-            Top = 107
+            Top = 109
             Width = 465
             Height = 21
             CharCase = ecUpperCase
@@ -1018,8 +1019,8 @@ inherited frmCadPedido: TfrmCadPedido
             OnExit = dbe_CODCFOExit
           end
           object dbe_CGCCFO: TDBEdit
-            Left = 607
-            Top = 110
+            Left = 647
+            Top = 109
             Width = 224
             Height = 21
             Color = clInfoBk
@@ -1055,8 +1056,8 @@ inherited frmCadPedido: TfrmCadPedido
             OnExit = dbe_CODNATExit
           end
           object dbe_CODCPG: TDBEdit
-            Left = 448
-            Top = 150
+            Left = 15
+            Top = 197
             Width = 65
             Height = 21
             Color = clInfoBk
@@ -1066,9 +1067,9 @@ inherited frmCadPedido: TfrmCadPedido
             OnExit = dbe_CODCPGExit
           end
           object dbeCPG_NOME: TDBEdit
-            Left = 519
-            Top = 150
-            Width = 171
+            Left = 86
+            Top = 197
+            Width = 152
             Height = 21
             Color = clInfoBk
             DataField = 'DESCRICAOCPG'
@@ -1102,7 +1103,7 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object dbe_IDREVISAOORCAMENTO: TDBEdit
-            Left = 16
+            Left = 245
             Top = 197
             Width = 32
             Height = 21
@@ -1114,7 +1115,7 @@ inherited frmCadPedido: TfrmCadPedido
             OnExit = dbe_IDREVISAOORCAMENTOExit
           end
           object dbeRevisao_DESCRICAO: TDBEdit
-            Left = 54
+            Left = 283
             Top = 197
             Width = 32
             Height = 21
@@ -1154,7 +1155,7 @@ inherited frmCadPedido: TfrmCadPedido
             OnExit = dbe_CODTMVExit
           end
           object btnIntegracao: TJvXPButton
-            Left = 837
+            Left = 877
             Top = 107
             Width = 28
             Height = 24
@@ -1198,7 +1199,7 @@ inherited frmCadPedido: TfrmCadPedido
             OnClick = btnIntegracaoClick
           end
           object btnComentario: TJvXPButton
-            Left = 837
+            Left = 877
             Top = 63
             Width = 28
             Height = 24
@@ -1238,7 +1239,7 @@ inherited frmCadPedido: TfrmCadPedido
             OnClick = btnComentarioClick
           end
           object btnFollowUp: TJvXPButton
-            Left = 803
+            Left = 843
             Top = 63
             Width = 28
             Height = 24
@@ -1281,7 +1282,7 @@ inherited frmCadPedido: TfrmCadPedido
             Visible = False
           end
           object DBEdit1: TDBEdit
-            Left = 607
+            Left = 647
             Top = 67
             Width = 190
             Height = 21
@@ -1292,8 +1293,8 @@ inherited frmCadPedido: TfrmCadPedido
             TabOrder = 14
           end
           object DBEdit2: TDBEdit
-            Left = 495
-            Top = 196
+            Left = 724
+            Top = 197
             Width = 128
             Height = 21
             Color = clBtnFace
@@ -1368,7 +1369,7 @@ inherited frmCadPedido: TfrmCadPedido
             end
           end
           object dbAtividade: TJvDBComboBox
-            Left = 399
+            Left = 628
             Top = 197
             Width = 90
             Height = 21
@@ -1564,24 +1565,67 @@ inherited frmCadPedido: TfrmCadPedido
           object dbrFinalidade: TDBRadioGroup
             Left = 15
             Top = 134
-            Width = 418
+            Width = 890
             Height = 40
             Caption = '&11. Finalidade'
-            Columns = 4
+            Columns = 7
             DataField = 'FINALIDADE'
             DataSource = dmPedido.dtsPedido
             Items.Strings = (
               'Industrializa'#231#227'o'
               'Uso e Consumo'
               'Revenda'
-              'Servi'#231'o')
+              'Servi'#231'o'
+              'Outra')
             TabOrder = 46
             TabStop = True
             Values.Strings = (
               'I'
               'U'
               'R'
-              'S')
+              'S'
+              '9')
+            OnChange = dbrFinalidadeChange
+          end
+          object pNatureza: TJvPanel
+            Left = 647
+            Top = 133
+            Width = 258
+            Height = 41
+            Transparent = True
+            BevelOuter = bvNone
+            TabOrder = 47
+            object cxLabel1: TcxLabel
+              Left = -1
+              Top = -3
+              Caption = ' Natureza '
+              ParentColor = False
+              Style.Color = clWindow
+            end
+            object dbeNatureza2_NOME: TDBEdit
+              Left = 73
+              Top = 16
+              Width = 152
+              Height = 21
+              Color = clInfoBk
+              DataField = 'NOMENATUREZA'
+              DataSource = dmPedido.dtsPedido
+              Enabled = False
+              TabOrder = 0
+              OnExit = dbe2_CODNATExit
+            end
+            object dbe2_CODNAT: TDBEdit
+              Left = 2
+              Top = 16
+              Width = 65
+              Height = 21
+              Color = clInfoBk
+              DataField = 'CODNATUREZA'
+              DataSource = dmPedido.dtsPedido
+              Enabled = False
+              TabOrder = 1
+              OnExit = dbe2_CODNATExit
+            end
           end
         end
       end
@@ -1759,14 +1803,14 @@ inherited frmCadPedido: TfrmCadPedido
         object pObs: TPanel
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 371
           Align = alClient
           TabOrder = 0
           object Panel3: TPanel
             Left = 1
             Top = 1
-            Width = 1097
+            Width = 1141
             Height = 45
             Align = alTop
             TabOrder = 0
@@ -1851,7 +1895,7 @@ inherited frmCadPedido: TfrmCadPedido
           object Panel4: TPanel
             Left = 1
             Top = 46
-            Width = 1097
+            Width = 1141
             Height = 324
             Align = alClient
             BevelInner = bvLowered
@@ -1860,7 +1904,7 @@ inherited frmCadPedido: TfrmCadPedido
             object dbOBS: TDBMemo
               Left = 2
               Top = 2
-              Width = 1093
+              Width = 1137
               Height = 119
               Align = alTop
               Color = clBtnFace
@@ -1873,7 +1917,7 @@ inherited frmCadPedido: TfrmCadPedido
             object dbObservacoes: TDBMemo
               Left = 2
               Top = 166
-              Width = 1093
+              Width = 1137
               Height = 156
               Align = alClient
               Color = clWhite
@@ -1885,7 +1929,7 @@ inherited frmCadPedido: TfrmCadPedido
             object Panel7: TPanel
               Left = 2
               Top = 121
-              Width = 1093
+              Width = 1137
               Height = 45
               Align = alTop
               TabOrder = 2
@@ -1975,7 +2019,7 @@ inherited frmCadPedido: TfrmCadPedido
         object PageControl3: TPageControl
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 371
           ActivePage = TabHoraMaquinas
           Align = alClient
@@ -1986,7 +2030,7 @@ inherited frmCadPedido: TfrmCadPedido
             object pnlEditaMaquina: TPanel
               Left = 0
               Top = 27
-              Width = 1091
+              Width = 1135
               Height = 32
               Align = alTop
               TabOrder = 0
@@ -2108,7 +2152,7 @@ inherited frmCadPedido: TfrmCadPedido
             object pnlIncluiMaquina: TPanel
               Left = 0
               Top = 0
-              Width = 1091
+              Width = 1135
               Height = 27
               Align = alTop
               TabOrder = 1
@@ -2275,7 +2319,7 @@ inherited frmCadPedido: TfrmCadPedido
             object cxGrid7: TcxGrid
               Left = 0
               Top = 59
-              Width = 1091
+              Width = 1135
               Height = 286
               Align = alClient
               TabOrder = 2
@@ -2316,7 +2360,7 @@ inherited frmCadPedido: TfrmCadPedido
             object pnlEditaChapa: TPanel
               Left = 0
               Top = 27
-              Width = 1091
+              Width = 1135
               Height = 57
               Align = alTop
               TabOrder = 0
@@ -2466,7 +2510,7 @@ inherited frmCadPedido: TfrmCadPedido
             object pnlIncluiChapa: TPanel
               Left = 0
               Top = 0
-              Width = 1091
+              Width = 1135
               Height = 27
               Align = alTop
               TabOrder = 1
@@ -2633,7 +2677,7 @@ inherited frmCadPedido: TfrmCadPedido
             object cxGrid6: TcxGrid
               Left = 0
               Top = 84
-              Width = 1091
+              Width = 1135
               Height = 261
               Align = alClient
               TabOrder = 2
@@ -3530,7 +3574,7 @@ inherited frmCadPedido: TfrmCadPedido
         object cxGrid555: TcxGrid
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 174
           Align = alTop
           TabOrder = 0
@@ -3567,7 +3611,7 @@ inherited frmCadPedido: TfrmCadPedido
           Properties.ReadOnly = True
           TabOrder = 1
           Height = 197
-          Width = 1099
+          Width = 1143
         end
       end
       object TabSheetDesvio: TTabSheet
@@ -3576,7 +3620,7 @@ inherited frmCadPedido: TfrmCadPedido
         object cxGridDesvio: TcxGrid
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 174
           Align = alTop
           TabOrder = 0
@@ -3610,7 +3654,7 @@ inherited frmCadPedido: TfrmCadPedido
           Properties.ReadOnly = True
           TabOrder = 1
           Height = 197
-          Width = 1099
+          Width = 1143
         end
       end
       object TabSheetInfoTecnica: TTabSheet
@@ -3619,7 +3663,7 @@ inherited frmCadPedido: TfrmCadPedido
         object cxGridInfo: TcxGrid
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 174
           Align = alTop
           TabOrder = 0
@@ -3653,7 +3697,7 @@ inherited frmCadPedido: TfrmCadPedido
           Properties.ReadOnly = True
           TabOrder = 1
           Height = 197
-          Width = 1099
+          Width = 1143
         end
       end
       object TabSheet1: TTabSheet
@@ -3668,12 +3712,12 @@ inherited frmCadPedido: TfrmCadPedido
           Properties.ReadOnly = True
           TabOrder = 0
           Height = 197
-          Width = 1099
+          Width = 1143
         end
         object cxGridRevisao: TcxGrid
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 174
           Align = alTop
           TabOrder = 1
@@ -3714,7 +3758,7 @@ inherited frmCadPedido: TfrmCadPedido
     object pgMOV: TPageControl
       Left = 0
       Top = 409
-      Width = 1107
+      Width = 1151
       Height = 316
       ActivePage = tsProdutos
       Align = alBottom
@@ -3723,7 +3767,7 @@ inherited frmCadPedido: TfrmCadPedido
       object tsProdutos: TTabSheet
         Caption = 'Itens'
         object JvNetscapeSplitter2: TJvNetscapeSplitter
-          Left = 922
+          Left = 966
           Top = 45
           Width = 9
           Height = 243
@@ -3737,7 +3781,7 @@ inherited frmCadPedido: TfrmCadPedido
         object pSpBotoes: TPanel
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 45
           Align = alTop
           TabOrder = 0
@@ -4248,7 +4292,7 @@ inherited frmCadPedido: TfrmCadPedido
           end
         end
         object Panel6: TPanel
-          Left = 931
+          Left = 975
           Top = 45
           Width = 168
           Height = 243
@@ -4412,7 +4456,7 @@ inherited frmCadPedido: TfrmCadPedido
         object cxGrid1: TcxGrid
           Left = 0
           Top = 45
-          Width = 922
+          Width = 966
           Height = 243
           Align = alClient
           Font.Charset = DEFAULT_CHARSET
@@ -4595,7 +4639,7 @@ inherited frmCadPedido: TfrmCadPedido
         object panelbotoes: TPanel
           Left = 0
           Top = 243
-          Width = 1099
+          Width = 1143
           Height = 45
           Align = alBottom
           TabOrder = 0
@@ -4829,14 +4873,14 @@ inherited frmCadPedido: TfrmCadPedido
         object Panel9: TPanel
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 243
           Align = alClient
           BevelOuter = bvNone
           Caption = 'Panel9'
           TabOrder = 1
           object pnlPadrao: TPanel
-            Left = 359
+            Left = 403
             Top = 0
             Width = 370
             Height = 243
@@ -4913,7 +4957,7 @@ inherited frmCadPedido: TfrmCadPedido
           object cxGrid4: TcxGrid
             Left = 0
             Top = 0
-            Width = 359
+            Width = 403
             Height = 243
             Align = alClient
             Font.Charset = DEFAULT_CHARSET
@@ -4999,7 +5043,7 @@ inherited frmCadPedido: TfrmCadPedido
             end
           end
           object pnlExtra: TPanel
-            Left = 729
+            Left = 773
             Top = 0
             Width = 370
             Height = 243
@@ -5079,7 +5123,7 @@ inherited frmCadPedido: TfrmCadPedido
         object Panel13: TPanel
           Left = 0
           Top = 0
-          Width = 1099
+          Width = 1143
           Height = 45
           Align = alTop
           TabOrder = 0
@@ -5163,7 +5207,7 @@ inherited frmCadPedido: TfrmCadPedido
         object cxGrid9: TcxGrid
           Left = 0
           Top = 45
-          Width = 1099
+          Width = 1143
           Height = 243
           Align = alClient
           Font.Charset = DEFAULT_CHARSET
@@ -5250,7 +5294,7 @@ inherited frmCadPedido: TfrmCadPedido
     Left = 48
     Top = 305
     Bitmap = {
-      494C010109000E00600510001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
+      494C010109000E00780510001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
       0000000000003600000028000000400000003000000001002000000000000030
       0000000000000000000000000000000000000000000000000000000000000000
       0000000000000000000000000000000000000000000000000000000000000000
