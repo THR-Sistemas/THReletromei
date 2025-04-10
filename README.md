@@ -7,8 +7,8 @@ Sistema para gestão de vendas de serviços e produtos integrado com TOTVS RM cr
 ```txt
 legado-crmeletromei/
 ├─ fontes/ - arquivos do projeto
-│  ├─ dados/ - scripts de atualizações de Bando de Dados
-├─ .github/
+│  └─ dados/ - scripts de atualizações de Bando de Dados
+└─ .github/
 ```
 
 ## Dependências 
